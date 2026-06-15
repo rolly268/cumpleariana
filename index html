@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis 15 Años</title>
+    <style>
+        body { font-family: 'Georgia', serif; background-color: #fce4ec; color: #333; text-align: center; padding: 20px; margin: 0; }
+        .card { background-color: white; max-width: 450px; margin: 0 auto; padding: 40px 20px; border-radius: 15px; box-shadow: 0 4px 15px rgba(0,0,0,0.1); border: 2px solid #f8bbd0; }
+        h1 { font-family: 'Georgia', serif; font-size: 2.5em; color: #d81b60; margin-bottom: 5px; font-style: italic; }
+        p { font-size: 1.1em; line-height: 1.6; }
+        .date-time { font-weight: bold; font-size: 1.2em; color: #ad1457; margin: 20px 0; }
+        .button { display: inline-block; background-color: #d81b60; color: white; padding: 12px 25px; text-decoration: none; border-radius: 25px; margin: 10px; font-weight: bold; transition: background 0.3s; }
+        .button:hover { background-color: #ad1457; }
+    </style>
+</head>
+<body>
+    <div class="card">
+        <p>Con la bendición de Dios y mis padres, tengo la alegría de invitarte a celebrar...</p>
+        <h1>Mis 15 Años</h1>
+        <h2>[Nombre de la Quinceañera]</h2>
+        
+        <div class="date-time">
+            <p>Sábado, [Día] de [Mes] de 202X<br>A las [Hora] PM</p>
+        </div>
+        
+        <p><strong>Lugar:</strong> [Nombre del Salón o Dirección]</p>
+        
+        <!-- Reemplaza URL_DE_GOOGLE_MAPS con tu enlace real -->
+        <a href="URL_DE_GOOGLE_MAPS" class="button" target="_blank">📍 Abrir en Maps</a>
+        
+        <p style="margin-top: 30px;">Tu presencia es el mejor regalo. Por favor, confírmame si nos acompañarás:</p>
+        
+        <!-- Reemplaza URL_DE_WHATSAPP con tu enlace real -->
+        <a href="URL_DE_WHATSAPP" class="button" target="_blank">✉️ Confirmar Asistencia</a>
+    </div>
+</body>
+</html>
